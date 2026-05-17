@@ -174,13 +174,13 @@ docker compose up --build
 ## Step 1 - Clone Repository
 
 ```bash
-git clone <your-repository-url>
+git clone ...
 ```
 
 ## Step 2 - Move into Project Directory
 
 ```bash
-cd deploying-web-application-with-nginx-and-mysql
+cd ...
 ```
 
 ## Step 3 - Start Application
@@ -274,8 +274,8 @@ By completing this project, we learned:
 Anyone who wants to practice this project can simply run:
 
 ```bash
-git clone <repo-url>
-cd <project-folder>
+git clone ..
+cd ..
 docker compose up --build
 ```
 
